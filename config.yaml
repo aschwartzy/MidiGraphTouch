@@ -1,0 +1,33 @@
+midi:
+  port_name: MidiGraphTouch
+  channel: 1
+  cc_x: 1
+  cc_y: 74
+  create_virtual: true
+
+# Touch processing
+# - deadzone: ignore movement near center
+# - clamp_radius: clamp normalized radius (0-1) to prevent jumps
+# - smoothing: 0 disables exponential smoothing
+# - threshold: minimum CC change before sending
+# - zero_on_release: send 0 when touch ends
+# - invert_y: flip vertical axis if desired
+touch:
+  deadzone: 0.05
+  clamp_radius: 1.0
+  smoothing: 0.2
+  threshold: 1
+  zero_on_release: true
+  invert_y: true
+
+ui:
+  full_screen: true
+  show_cc_meters: true
+  background_color: [10, 10, 10]
+  axis_color: [80, 80, 80]
+  touch_color: [0, 200, 255]
+  meter_color: [0, 180, 80]
+  text_color: [220, 220, 220]
+  font_size: 24
+  meter_width: 18
+  meter_padding: 10
